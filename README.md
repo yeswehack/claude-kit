@@ -94,9 +94,11 @@ your phrasing matches their trigger):
 
 | Skill | Invoke it for... | What it does |
 |---|---|---|
-| `/ywh:write` | "how should I structure this?", "help me write this up" | Shapes the draft into the required sections (aligned with YesWeHack guidance) with per-section format rules. Drafts from your facts, asks when one is missing. |
+| `/ywh:write` | "how should I structure this?", "help me write this up" | Drafts Description, replayable PoC with an explanation of the observed response, curl or a script when needed, Impact, and Remediation. Keeps submission fields outside the report body and asks for missing evidence. |
 | `/ywh:triage` | "is this ready to submit?", "triage this", "validate my draft" | Returns a verdict (READY / NEEDS FIXES / DO NOT SUBMIT) with concrete fixes. Runs the unverified-output checklist internally and the class gotchas for whatever you claimed. |
 | `/ywh:gotchas` | you name a vulnerability class | Loads that class's minimum proof, common N/A (auto-close) patterns, and impact-overclaim traps. Covers XSS, SQLi, SSRF, IDOR, CSRF, RCE, SSTI, XXE, open redirect, auth bypass, info disclosure, race condition, CORS, and path traversal / LFI. |
+
+See the [fictional report example](docs/report-example.md) for the `/ywh:write` body format.
 
 Skills are namespaced (`/ywh:...`) so they never clash with your own.
 Auto-invocation is semantic, not guaranteed - for the final
